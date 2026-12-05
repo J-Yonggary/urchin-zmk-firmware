@@ -55,17 +55,19 @@
 
 	combos {
 		compatible = "zmk,combos";
-		// both right thumb keys
-		combo_accent {
+		// both top_right keys
+		combo_backspace {
 			timeout-ms = <200>;
-			key-positions = <32 33>;
-			bindings = <&mo ACCENT>;
+			key-positions = <8 9>;
+			bindings = <&kp BACKSPACE>;
+			layers = <BASE>;
 		};
-		// internal-left & external-right thumb keys
-		combo_sym2 {
+		// leftmost keys
+		combo_taskmgr {
 			timeout-ms = <200>;
-			key-positions = <31 33>;
-			bindings = <&mo SYM2>;
+			key-positions = <0 10 20>;
+			bindings = <&kp LC(LS(ESC))>;
+			layers = <BASE>;
 		};
 		// both left thumb keys
 		combo_settings {
