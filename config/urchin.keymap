@@ -35,7 +35,7 @@
 			compatible = "zmk,behavior-hold-tap";
 			label = "QUICK_TAP";
 			#binding-cells = <2>;
-			flavor = "hold-preferred";
+			flavor = "balanced";
 			tapping-term-ms = <200>;
 			quick-tap-ms = <200>;
 			bindings = <&kp>, <&kp>;
@@ -75,6 +75,12 @@
 			key-positions = <30 31>;
 			bindings = <&mo SETTINGS>;
 		};
+		combo_right_alt {
+			timeout-ms = <200>;
+			key-positions = <32 33>;
+			bindings = <&kp RIGHT_ALT>;
+			layers = <BASE>;
+		};
 	};
 
 	keymap {
@@ -94,9 +100,9 @@
 		sym_layer {
 			label = "Sym.";
 			bindings = <
-			&kp CAPS &kp N2 &kp N3 &kp N4 &kp BSLH		                                    &kp N7 &kp N8 &kp N9 &kp MINUS &kp EQUAL
-			&sk LSHIFT &kp IT_USD &kp IT_LPAR &kp IT_LBRC &kp IT_LBKT  &kp N4 &kp N5 &kp N6 &kp LBKT &kp RBKT
-			&sk LCTRL &sk LGUI &sk LALT &kp IT_RBRC &kp IT_RBKT 	&kp N1 &kp N2 &kp N3 &kp SEMI &kp APOS
+			&kp CAPS &trans &trans &trans &kp BSLH		                                    &kp N7 &kp N8 &kp N9 &kp MINUS &kp EQUAL
+			&sk LSHIFT &trans     &trans      &trans      &trans       &kp N4 &kp N5 &kp N6 &kp LBKT &kp RBKT
+			&sk LCTRL &sk LGUI &sk LALT &trans      &trans      	&kp N1 &kp N2 &kp N3 &kp SEMI &kp APOS
 														&mo FNC  &mo SYM2       &kp LANG2 &kp N0
 			>;
 		};
@@ -107,7 +113,7 @@
 			bindings = <
 			&kp TAB  &kp LC(W)  &kp LG(E)  &kp LC(R)  &kp LC(T)    	&kp PG_UP  &kp HOME &kp UP &kp END &kp BSPC
 			&kp LC(A) &kp LC(S) &kp LC(D) &kp LC(F) &kp LC(Z) 			&kp PG_DN &kp LEFT  &kp DOWN  &kp RIGHT   &kp DEL
-			&kp LC(Z)  &kp LC(X) &kp LC(C) &kp LC(V)   &kp LC(V)          &trans &kp BSPC &trans &trans  &kp FSLH
+			&kp LC(Z)  &kp LC(X) &kp LC(C) &kp LC(V)   &kp LC(V)          &kp LC(V) &trans   &trans &trans  &kp FSLH
 																		&trans &kp LCTRL    &kp RALT  &mo FNC 
 			>;
 		};
