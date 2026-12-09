@@ -131,7 +131,7 @@
 			bindings = <
 			&kp TAB        &kp F2       &trans         &kp F4           &kp DELETE      &kp PG_UP  &kp HOME &kp UP &kp END &trans
 			&sk LEFT_GUI   &sk LEFT_ALT &sk LEFT_SHIFT &sk LEFT_CONTROL &trans    	    &kp PG_DN &kp LEFT  &kp DOWN  &kp RIGHT   &trans
-			&trans         &trans       &trans         &trans           &trans          &trans         &mkp LCLK &kp K_APP &trans  &kp FSLH
+			&trans         &trans       &trans         &trans           &trans          &trans         &mkp LCLK &kp K_APP &trans  &kp QUESTION
 																&none  &mo FNC          &trans    &trans 
 			>;
 		};
