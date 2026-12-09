@@ -151,7 +151,7 @@
 		symbols_2_layer {
 			label = "Sym.2";
 			bindings = <
-			&kp TILDE  &kp EXCLAMATION  &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET	        &kp N7  &kp N8  &kp N9  &kp N0  &trans
+			&kp TAB    &kp EXCLAMATION  &kp UNDERSCORE &kp LEFT_BRACKET  &kp RIGHT_BRACKET	        &kp N7  &kp N8  &kp N9  &kp N0  &trans
 			&trans     &trans    &sk LEFT_SHIFT  &kp SEMICOLON	  &kp SINGLE_QUOTE          &kp N4  &kp N5  &kp N6  &kp BACKSLASH  &kp RETURN
 			&kp PLUS  &kp MINUS  &kp ASTERISK    &kp SLASH 		  &kp EQUAL   	            &kp N1  &kp N2  &kp N3  &kp COMMA  &kp PERIOD
 																  &mo EXT  &tog 4           &kp BACKSPACE  &kp N0
